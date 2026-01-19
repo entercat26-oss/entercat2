@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarun Kumar E | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ================= RESET ================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+/* ================= BACKGROUND ================= */
+body{
+  background:
+    radial-gradient(circle at 20% 30%, rgba(168,85,247,0.15), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(236,72,153,0.12), transparent 45%),
+    linear-gradient(-45deg,#050008,#12001f,#1a0033,#050008);
+  background-size:400% 400%;
+  animation:bgMove 20s ease infinite;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+@keyframes bgMove{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+/* ================= NAV ================= */
+nav{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(0,0,0,0.65);
+  backdrop-filter:blur(12px);
+  z-index:1000;
+}
+
+nav h2{color:#a855f7;font-weight:700;}
+nav ul{list-style:none;display:flex;gap:30px;}
+nav a{text-decoration:none;color:#fff;font-weight:500;}
+nav a:hover{color:#a855f7;}
+
+/* ================= SECTIONS ================= */
+section{
+  padding:120px 80px;
+}
+
+h2{
+  font-size:40px;
+  color:#a855f7;
+  margin-bottom:50px;
+}
+
+/* ================= PROJECTS ================= */
+.projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+  gap:45px;
+}
+
+.project{
+  position:relative;
+  background:#0b0014;
+  padding:34px;
+  border-radius:26px;
+  box-shadow:0 0 35px rgba(168,85,247,.45);
+  display:flex;
+  flex-direction:column;
+  min-height:480px;
+}
+
+.project::before{
+  content:"";
+  position:absolute;
+  inset:-3px;
+  border-radius:28px;
+  background:linear-gradient(135deg,#ec4899,#a855f7,#9333ea);
+  z-index:-1;
+}
+
+.project h3{
+  font-size:22px;
+  margin-bottom:12px;
+}
+
+.project p{
+  font-size:15px;
+  line-height:1.6;
+  opacity:.9;
+}
+
+/* tech tags */
+.tech-stack{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:18px;
+}
+
+.tech-stack span{
+  padding:6px 14px;
+  border-radius:20px;
+  font-size:12px;
+  background:rgba(168,85,247,.15);
+  border:1px solid rgba(168,85,247,.45);
+  color:#e9d5ff;
+}
+
+/* button alignment FIX */
+.project-actions{
+  margin-top:auto;
+  padding-top:30px;
+}
+
+.project-actions a{
+  display:inline-block;
+  padding:12px 34px;
+  border-radius:30px;
+  border:2px solid #a855f7;
+  text-decoration:none;
+  color:#fff;
+  font-weight:500;
+  box-shadow:0 0 25px rgba(168,85,247,.7);
+  transition:.3s;
+}
+
+.project-actions a:hover{
+  background:#a855f7;
+  color:#000;
+}
+
+/* ================= SKILLS & CERTIFICATES ================= */
+.skills,
+.certificates{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(360px,1fr));
+  gap:45px;
+}
+
+.skill-box,
+.certificate{
+  position:relative;
+  min-height:150px;
+  padding:36px 30px;
+  border-radius:32px;
+  background:rgba(15,0,25,.88);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  box-shadow:
+    0 0 30px rgba(168,85,247,.5),
+    inset 0 0 30px rgba(168,85,247,.1);
+}
+
+.skill-box::before,
+.certificate::before{
+  content:"";
+  position:absolute;
+  inset:-3px;
+  border-radius:34px;
+  background:linear-gradient(135deg,#ec4899,#a855f7,#9333ea);
+  z-index:-1;
+}
+
+.skill-box img{
+  width:64px;
+  height:64px;
+  margin-bottom:14px;
+  filter:drop-shadow(0 0 14px rgba(168,85,247,.7));
+}
+
+.skill-box p{
+  font-size:18px;
+  font-weight:600;
+}
+
+.certificate{
+  font-size:18px;
+  font-weight:600;
+  line-height:1.6;
+}
+
+/* ================= FOOTER ================= */
+footer{
+  padding:40px;
+  text-align:center;
+  background:#06000a;
+  border-top:1px solid rgba(168,85,247,.35);
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:900px){
+  section{padding:90px 30px;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Tarun Kumar E</h2>
+  <ul>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#certificates">Certificates</a></li>
+  </ul>
+</nav>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>ML Recommendation System</h3>
+<p>Machine learning based recommendation engine using similarity algorithms to provide personalized suggestions.</p>
+<div class="tech-stack">
+<span>Python</span><span>Machine Learning</span><span>Pandas</span><span>Scikit‑learn</span>
+</div>
+<div class="project-actions">
+<a href="https://github.com/tarun22082005-lang/ML-recommendation-system" target="_blank">GitHub Repo</a>
+</div>
+</div>
+
+<div class="project">
+<h3>Sales Analysis Dashboard</h3>
+<p>Power BI dashboard analyzing revenue, KPIs, regional performance and business growth trends.</p>
+<div class="tech-stack">
+<span>Power BI</span><span>DAX</span><span>Business Analytics</span>
+</div>
+<div class="project-actions">
+<a href="https://github.com/tarun22082005-lang/Sales-Analysis" target="_blank">GitHub Repo</a>
+</div>
+</div>
+
+<div class="project">
+<h3>Customer Churn Analysis</h3>
+<p>Exploratory data analysis and predictive modeling to identify customer churn drivers.</p>
+<div class="tech-stack">
+<span>Python</span><span>EDA</span><span>Classification</span>
+</div>
+<div class="project-actions">
+<a href="https://github.com/tarun22082005-lang/Churn-analysis" target="_blank">GitHub Repo</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div class="skill-box"><img src="https://img.icons8.com/color/96/power-bi.png"><p>Power BI</p></div>
+<div class="skill-box"><img src="https://img.icons8.com/color/96/tableau-software.png"><p>Tableau</p></div>
+<div class="skill-box"><img src="https://img.icons8.com/color/96/sql.png"><p>SQL</p></div>
+<div class="skill-box"><img src="https://img.icons8.com/color/96/python.png"><p>Python</p></div>
+<div class="skill-box"><img src="https://img.icons8.com/color/96/artificial-intelligence.png"><p>Machine Learning</p></div>
+<div class="skill-box"><img src="https://img.icons8.com/color/96/hadoop-distributed-file-system.png"><p>HDFS</p></div>
+</div>
+</section>
+
+<section id="certificates">
+<h2>Certificates</h2>
+<div class="certificates">
+<div class="certificate">Mastering Gen AI and ChatGPT – GeeksforGeeks</div>
+<div class="certificate">AWS Generative AI Foundations – AWS</div>
+<div class="certificate">Exploratory Data Analysis – Great Learning</div>
+<div class="certificate">Google Data Analytics – Great Learning</div>
+<div class="certificate">TATA Data Analytics Job Simulation – Forage</div>
+</div>
+</section>
+
+<footer>© 2026 Tarun Kumar E</footer>
+
+</body>
+</html>
